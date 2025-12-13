@@ -9,8 +9,8 @@ const Header = () => {
 
              <div className="links">
               <NavLink to="/">Dashboard</NavLink>
-              <NavLink to="/myrequests">My Requests</NavLink>
-              <NavLink to="/createrequest">Add Request</NavLink>
+              <NavLink to="/app/myrequests">My Requests</NavLink>
+              <NavLink to="/app/createrequest">Add Request</NavLink>
               <button className="logout-btn">Logout</button>
             </div>
 

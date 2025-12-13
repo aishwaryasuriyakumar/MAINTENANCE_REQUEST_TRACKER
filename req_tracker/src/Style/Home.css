@@ -1,0 +1,52 @@
+.home-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f0f7ff;
+}
+
+.home-container {
+  text-align: center;
+  padding: 30px;
+}
+
+.home-container h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1e3f66;
+}
+
+.home-container p {
+  margin-top: 10px;
+  color: #3b5875;
+  font-size: 18px;
+}
+
+.home-buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.home-buttons button {
+  padding: 12px 25px;
+  background: #214b77;
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.home-buttons button:hover {
+  background: #163351;
+}
+
+.home-image {
+  margin-top: 40px;
+  width: 500px;
+  border-radius: 10px;
+}

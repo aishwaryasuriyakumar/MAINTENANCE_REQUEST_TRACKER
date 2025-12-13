@@ -1,15 +1,17 @@
 .header {
   display: flex;
+  justify-content: space-between;  /* title stays LEFT, menu RIGHT */
   align-items: center;
-  justify-content: space-between;
   padding: 15px 30px;
-  border-bottom: 1px solid black;
-  background: #fdfdfd;
+
+  background: #e8f2ff;       /* ocean tint */
+  border-bottom: 2px solid #bcd7f5;  /* ocean underline */
 }
 
 .app-title {
   font-size: 22px;
   font-weight: bold;
+  color: #1e3f66;
 }
 
 .links {
@@ -20,16 +22,21 @@
 
 .links a {
   text-decoration: none;
-  color: black;
-  font-weight: bold;
+  color: #214b77;
+  font-weight: 600;
 }
 
 .logout-btn {
   padding: 8px 14px;
-  background: black;
+  background: #214b77;
   color: white;
-  border: none;
   border-radius: 6px;
   cursor: pointer;
-  font-weight: bold;
+  font-weight: 600;
+  border: none;
+  transition: 0.2s;
+}
+
+.logout-btn:hover {
+  background: #163351;
 }

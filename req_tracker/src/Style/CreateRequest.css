@@ -1,0 +1,104 @@
+/* Page Background + Centering */
+.create-page {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #e8f2ff, #eef6ff);
+  display: flex;
+  justify-content: center; /* ✔ keep centered horizontally */
+  align-items: flex-start; /* ✔ keep natural top spacing */
+  padding-top: 40px;
+}
+
+/* OUTER BOX */
+.create-container {
+  width: 700px;
+  padding: 30px;
+  border-radius: 18px;
+
+  background: #f2f7ff; /* soft ocean blue */
+
+  /* slight glow */
+  box-shadow: 0 4px 15px rgba(108, 142, 191, 0.25);
+}
+
+/* TITLE */
+.create-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1e3f66;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+/* INNER FORM CARD */
+.create-form {
+  padding: 25px 20px;
+
+  background: #ffffffcc; /* soft transparent white */
+  border: 1px solid #c9ddf8;
+  border-radius: 12px;
+
+  box-shadow: 0 2px 8px rgba(108, 142, 191, 0.15);
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* LABELS */
+.create-form label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e3f66;
+}
+
+/* INPUTS, TEXTAREA, SELECT */
+.create-form input,
+.create-form select,
+.create-form textarea {
+  padding: 12px;
+  border-radius: 8px;
+
+  background: #e8f2ff; /* ✔ light ocean tint */
+  border: 1px solid #bcd7f5;
+  color: #214b77;
+
+  font-size: 15px;
+  outline: none;
+}
+
+/* No white dropdown arrow */
+.create-form select {
+  appearance: none;
+}
+
+/* Focus glow */
+.create-form input:focus,
+.create-form select:focus,
+.create-form textarea:focus {
+  border-color: #214b77;
+  box-shadow: 0 0 5px rgba(33, 75, 119, 0.25);
+}
+
+/* TEXTAREA */
+.create-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* SUBMIT BUTTON */
+.submit-btn {
+  margin-top: 10px;
+  padding: 12px;
+
+  background: #214b77; /* ocean deep blue */
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.submit-btn:hover {
+  background: #163351; /* darker ocean */
+}

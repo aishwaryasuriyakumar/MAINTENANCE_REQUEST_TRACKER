@@ -1,67 +1,106 @@
-.dashboard-container {
-  display: flex;
-  gap: 40px;
-  padding: 30px;
+/* Page wrapper */
+.dashboard-wrapper {
+  padding: 25px;
+  background: #eef6ff; /* light ocean background */
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
 }
 
+/* STATUS BOX – updated with soft ocean background */
 .status-box {
-  width: 250px;
-  padding: 20px;
-  border: 1px solid black;
-  border-radius: 8px;
-  background: #f9f9f9;
+  width: 260px;
+  padding: 16px 20px;
+
+  background: #f2f7ff; /* 🌊 new mild ocean inside color */
+
+  border: 1px solid #bcd7f5;
+  border-radius: 10px;
+  margin-top: 15px;
+
+  /* slight ocean shadow */
+  box-shadow: 0 2px 8px rgba(108, 142, 191, 0.18);
 }
 
 .status-box h3 {
-  margin-bottom: 15px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e3f66;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #d5e7fa;
+  padding-bottom: 5px;
 }
 
-
-.recent-requests {
-  flex: 1;
+.status-box p {
+  color: #335f8a;
+  font-size: 15px;
+  margin: 4px 0;
 }
 
-.recent-requests h3 {
-  margin-bottom: 15px;
+/* RECENT REQUESTS TITLE */
+.recent-box h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e3f66;
+  margin: 20px 0 10px;
 }
 
-
+/* TABLE styling */
 table {
   width: 100%;
   border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+
+  box-shadow: 0 2px 8px rgba(108, 142, 191, 0.15);
 }
 
-table th,
+table th {
+  background: #dcecff;
+  padding: 12px;
+  color: #214b77;
+  font-weight: 600;
+  font-size: 15px;
+  border-bottom: 1px solid #c8def7;
+}
+
 table td {
-  border: 1px solid black;
-  padding: 10px;
-  text-align: left;
+  padding: 12px;
+  font-size: 15px;
+  color: #335f8a;
+  border-bottom: 1px solid #e8f1fc;
 }
 
+/* Hover – mild ocean */
+table tr:hover td {
+  background: #f4f9ff;
+}
+
+/* View arrow */
 .view-btn {
+  font-size: 20px;
+  color: #214b77;
   text-decoration: none;
-  font-weight: bold;
-  font-size: 18px;
+  transition: 0.2s;
 }
 
+.view-btn:hover {
+  color: #163351;
+}
+
+/* Raise Request Button */
 .raise-btn {
   display: inline-block;
-  margin-top: 20px;
+  margin-top: 18px;
   padding: 12px 20px;
-  background: black;
+  background: #214b77;
   color: white;
-  text-decoration: none;
-  font-weight: bold;
-  border-radius: 6px;
-}
-
-.status-box {
-  width: 250px;            
-  padding: 15px;
-  border: 1px solid black;
   border-radius: 8px;
-  background: #f9f9f9;
-  margin-top: 25px;          /* only top margin */
-  text-align: left;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s;
 }
 
+.raise-btn:hover {
+  background: #163351;
+}

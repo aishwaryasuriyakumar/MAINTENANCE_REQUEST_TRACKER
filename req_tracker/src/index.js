@@ -5,6 +5,7 @@ import App from "./App";
 import reportWebVitals from "./reportWebVitals";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 
+import Home from "./Pages/Home";
 import Login from "./Pages/Login";
 import Register from "./Pages/Register";
 import Dashboard from "./Pages/Dashboard";
@@ -16,56 +17,33 @@ import AdminDashboard from "./Pages/AdminDashboard";
 import UpdateRequest from "./Pages/UpdateRequest";
 import Profile from "./Pages/Profile";
 
-//just to create url and on which url which page should render/displayed => createBrowserRouter which takes array
 const routerVariables = createBrowserRouter([
+  
+  {
+    path: "/",
+    element: <Home />,
+  },
+  {
+    path: "/login",
+    element: <Login />,
+  },
+  {
+    path: "/register",
+    element: <Register />,
+  },
+
   {
     path: "/",
     element: <App />,
     children: [
-      {
-        path: "/login",
-        element: <Login></Login>,
-      },
-      {
-        path: "/register",
-        element: <Register></Register>,
-      },
-      {
-        path: "/",
-        element: <Dashboard></Dashboard>,
-      },
-      {
-        path: "/myrequests",
-        element: <MyRequests></MyRequests>,
-      },
-      {
-        path: "/createrequest",
-        element: <CreateRequest></CreateRequest>,
-      },
-      {
-        path: "/request/:id",
-        element: <RequestDetails></RequestDetails>,
-      },
-      {
-        path: "/editrequest/:id",
-        element: <EditRequest></EditRequest>,
-      },
-      {
-        path: "/admindashboard",
-        element: <AdminDashboard></AdminDashboard>,
-      },
-      {
-        path: "/updaterequest/:id",
-        element: <UpdateRequest></UpdateRequest>,
-      },
-      {
-        path: "/profile",
-        element: <Profile></Profile>,
-      },
-      {
-        path: "*",
-        element: <h1>Page not found Please check your URL</h1>,
-      },
+      { path: "dashboard", element: <Dashboard /> },
+      { path: "admindashboard", element: <AdminDashboard /> },
+      { path: "myrequests", element: <MyRequests /> },
+      { path: "createrequest", element: <CreateRequest /> },
+      { path: "request/:id", element: <RequestDetails /> },
+      { path: "editrequest/:id", element: <EditRequest /> },
+      { path: "updaterequest/:id", element: <UpdateRequest /> },
+      { path: "profile", element: <Profile /> },
     ],
   },
 ]);
@@ -73,7 +51,7 @@ const routerVariables = createBrowserRouter([
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
   <React.StrictMode>
-    <RouterProvider router={routerVariables}></RouterProvider>
+    <RouterProvider router={routerVariables} />
   </React.StrictMode>
 );
 

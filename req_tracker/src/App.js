@@ -1,7 +1,7 @@
 import './App.css';
 import { Outlet } from 'react-router-dom';
-import Header from './Components/Header';
 import { useEffect, useState } from 'react';
+import Header from './Components/header';
 
 function App() {
   let [data, setData] = useState([]);
@@ -9,7 +9,7 @@ function App() {
   useEffect(() => {
     const fetchRequestDetails = async () => {
       try {
-        const response = await fetch("http://localhost:3000/Requests.json");
+        const response = await fetch("http://localhost:3000/Request.json");
         const r = await response.json();
         setData(r);
       } catch (err) {}
@@ -21,7 +21,7 @@ function App() {
 
   return (
     <div className="App">
-      <Header></Header>
+     <Header></Header>
       <Outlet context={{ data }}></Outlet>
     </div>
   );
